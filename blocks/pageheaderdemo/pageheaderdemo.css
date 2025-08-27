@@ -1,0 +1,29 @@
+      .pageheaderdemo {
+        position: relative;
+      }
+      .pageheader-img {
+        position: relative;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 100%;
+      }
+    
+      .pageheaderdemo-text-wrapper {
+        position: absolute;
+        top: 0 ;
+        left: 0;
+        background-color: red;
+        color: white;
+        padding: 5px;
+        width: 65%; 
+        border-radius: 0 16px 16px 0;
+        top :20%;
+        height :60%;
+        overflow :hidden;    
+      }
+      .pageheaderdemo-byline a.button:any-link {
+        background-color: white;
+        border-radius: 5px;
+        line-height: 1;
+      }
